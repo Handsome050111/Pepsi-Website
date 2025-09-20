@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo</title>
+   <style>
+     #bgvideo{
+        position:fixed;
+        width: 100%;
+        height: fit-content;
+        z-index: -1;
+       
+     }
+     .bg{
+        position: relative;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        z-index: 1;
+        color: whitesmoke;
+        height: 100%;
+     }
+   </style>
+</head>
+<body>
+    <video autoplay loop muted id="bgvideo">
+        <source src="need for speed.mp4" type="video/mp4">
+    </video>
+    <div class="bg">
+        <h1>Welcome to Our Websites</h1>
+    </div>
+    
+</body>
+</html>
